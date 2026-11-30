@@ -1,2 +1,2 @@
-# Ignore solution files for exercises
-/exercise/*/my_solution.py
+# Ignore solution files for exercises (any folder)
+my_solution.py
