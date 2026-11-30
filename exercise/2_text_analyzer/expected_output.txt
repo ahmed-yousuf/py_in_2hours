@@ -1,0 +1,18 @@
+Clean sentence: "Python is easy and Python is fun"
+Length before strip: 38
+Length after strip: 32
+Upper: PYTHON IS EASY AND PYTHON IS FUN
+Lower: python is easy and python is fun
+Times 'Python' appears: 2
+New sentence: Python is easy and Python is powerful
+First 6 letters: Python
+Last 3 letters: fun
+Reversed: nuf si nohtyP dna ysae si nohtyP
+Number of words: 7
+Starts with 'Python'? True
+------------------------------
+Email: ahmed.ali@gmail.com
+Username: ahmed.ali
+Domain: gmail.com
+Is Gmail? True
+Hidden: ah*******@gmail.com

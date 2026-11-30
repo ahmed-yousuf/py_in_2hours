@@ -1,0 +1,22 @@
+--- All books ---
+1. Python Basics by Sara (2020) - Available
+2. Data Science by Omar (2018) - Borrowed
+3. Web Design by Huda (2022) - Available
+4. AI for Everyone by Sara (2023) - Available
+--- Actions ---
+You borrowed 'Python Basics'
+Sorry, 'Python Basics' is already borrowed
+'Cooking 101' is not in the library
+Thank you for returning 'Data Science'
+'Web Design' was not borrowed
+Added 'Cyber Security'
+--- After actions ---
+1. Python Basics by Sara (2020) - Borrowed
+2. Data Science by Omar (2018) - Available
+3. Web Design by Huda (2022) - Available
+4. AI for Everyone by Sara (2023) - Available
+5. Cyber Security by Ali (2024) - Available
+--- Stats ---
+Books by Sara: ['Python Basics', 'AI for Everyone']
+Available: 4 of 5
+Newest book: Cyber Security (2024)

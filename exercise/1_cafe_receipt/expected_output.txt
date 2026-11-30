@@ -1,0 +1,13 @@
+==============================
+CAFE RECEIPT
+==============================
+Customer: Sara
+Coffee x 2 = 31.00 SAR
+Cake x 1 = 22.75 SAR
+------------------------------
+Subtotal: 53.75 SAR
+VAT 15%: 8.06 SAR
+Total: 61.81 SAR
+Rounded total: 62 SAR
+==============================
+Type of coffee_price after conversion: <class 'float'>

@@ -1,0 +1,18 @@
+Added 2 x milk = 13.00 SAR
+Sorry, we don't sell chocolate
+Added 1 x eggs = 12.00 SAR
+Skipping bread: quantity is 0
+Cannot add cheese: over budget
+Added 3 x bread = 12.00 SAR
+Customer said STOP - finished shopping.
+=========================
+CART
+- milk: 2
+- eggs: 1
+- bread: 3
+=========================
+Items in cart: 3
+Total units: 6
+Total: 37.00 SAR
+Left from budget: 18.00 SAR
+Not found: ['chocolate']

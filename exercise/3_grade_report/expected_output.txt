@@ -1,0 +1,13 @@
+===== GRADE REPORT =====
+Sara: 92 (A) - attendance 95% - PASS
+   -> Honor student!
+Omar: 67 (D) - attendance 80% - PASS
+Huda: 85 (B) - attendance 70% - FAIL
+   -> Good score but low attendance
+Ali: 45 (F) - attendance 90% - FAIL
+Noor: 78 (C) - attendance 88% - PASS
+Khalid: 59 (F) - attendance 60% - FAIL
+========================
+Passed: 3
+Failed: 3
+Class average: 71.0

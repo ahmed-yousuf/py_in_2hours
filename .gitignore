@@ -1,0 +1,7 @@
+# Ignore solution files for exercises
+./exercise/1_cafe_receipt/my_solution.py
+./exercise/2_text_analyzer/my_solution.py
+./exercise/3_another_exercise/my_solution.py
+./exercise/4_yet_another_exercise/my_solution.py
+./exercise/5_some_other_exercise/my_solution.py
+
